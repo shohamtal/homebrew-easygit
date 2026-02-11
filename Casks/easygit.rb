@@ -1,6 +1,6 @@
 cask "easygit" do
   version "1.0.0"
-  sha256 "1c6cfada75b1b9a11d1567d59674e23dc2311e96198a84da1db447c2fd029201"
+  sha256 "63e8ff50cf3da24b6b287b18dc82d908fd1a06c3d872f6521009d86c7af15b1b"
 
   url "https://github.com/shohamtal/EasyGit/releases/download/v#{version}/EasyGit.zip"
   name "EasyGit"
